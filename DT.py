@@ -1,12 +1,9 @@
 import streamlit as st
 import pandas as pd
-import numpy as np
-import numbers
 import datetime
 import sqlite3
 import os
 from datetime import datetime, date
-import tkinter as tk
 
 # UI Layout
 st.set_page_config(page_title="Excavation Permit System", layout="wide")
